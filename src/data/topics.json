@@ -5841,5 +5841,29 @@
     "covered": true,
     "publishedDate": "2026-11-27",
     "publishedSlug": "puestos-trabajo-imss-octubre-2026-estancamiento"
+  },
+  {
+    "id": "endiseg-2021-diversidad-sexual-genero-poblacion-lgbti-mexico",
+    "title": "ENDISEG 2021: radiografía estadística de la población LGBTI+ en México y la agenda pendiente a 2026",
+    "category": "datos",
+    "description": "Análisis de la ENDISEG 2021 del INEGI: 5.1 por ciento de las personas de 15 años y más se identifica como LGBTI+, brechas estructurales y segunda edición pendiente.",
+    "keyPoints": [
+      "Levantamiento en vivienda del 23-ago-2021 al 16-ene-2022 en ~44 mil viviendas; población de 15 años y más",
+      "5.1% (5 millones) se autoidentifica LGBTI+; 4.8% orientación LGB+ y 0.9% identidad Trans+",
+      "Estado de México, CDMX y Veracruz concentran el mayor volumen absoluto; Colima (8.7%) el mayor porcentaje",
+      "67.5% de la población LGBTI+ tiene entre 15 y 29 años; 62.0% con nivel medio superior o superior",
+      "Rechazo laboral últimos 12 meses: 28.1% LGBTI+ vs 18.4% No LGBTI+",
+      "Pensamientos suicidas alguna vez: 26.1% LGBTI+ vs 7.9% No LGBTI+; 1.4 millones con ideación o intento",
+      "Segunda edición de la ENDISEG pendiente en agenda del INEGI hacia 2026"
+    ],
+    "dataSources": [
+      "INEGI",
+      "CONAPRED",
+      "SCJN",
+      "BID"
+    ],
+    "covered": true,
+    "publishedDate": "2026-11-28",
+    "publishedSlug": "endiseg-2021-diversidad-sexual-genero-poblacion-lgbti-mexico"
   }
 ]
