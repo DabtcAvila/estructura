@@ -5865,5 +5865,32 @@
     "covered": true,
     "publishedDate": "2026-11-28",
     "publishedSlug": "endiseg-2021-diversidad-sexual-genero-poblacion-lgbti-mexico"
+  },
+  {
+    "id": "industria-familiar-lft-capitulo-xv-articulo-351-mexico-2026",
+    "title": "Industria familiar en México: arquitectura del Capítulo XV de la LFT, exclusión del régimen obligatorio del IMSS y lectura estadística a 2026",
+    "category": "laboral",
+    "description": "Análisis del Capítulo XV de la LFT (artículos 351 a 353): definición del taller familiar, exclusión de la LFT, aseguramiento voluntario al IMSS por la fracción I del artículo 13 de la LSS y dimensión estadística a 2026.",
+    "keyPoints": [
+      "Capítulo XV de la LFT (arts. 351-353), sin reforma desde 1970 y no tocado por los decretos de febrero de 2025",
+      "Artículo 351: talleres integrados exclusivamente por cónyuges, ascendientes, descendientes y pupilos",
+      "Artículo 352: inaplicabilidad de la LFT salvo las normas de higiene y seguridad",
+      "Artículo 353: vigilancia a cargo de la Inspección del Trabajo (DGIFT-STPS)",
+      "LSS artículo 13 fracción I: aseguramiento voluntario al régimen obligatorio; reforma DOF 29-nov y 1-dic-2023",
+      "Frontera estricta: primos, tíos, hermanos o sobrinos laboralizan la relación y obligan al alta en el IMSS",
+      "INEGI Censos Económicos 2024: 7,093,631 establecimientos y 36,592,279 personas ocupadas",
+      "ENOE 2026: ~1.9 millones de personas (3.1% de la ocupación) en negocios o parcelas familiares sin pago",
+      "Sector informal 24.8% del PIB en 2023 (MEI-INEGI, cifras preliminares)"
+    ],
+    "dataSources": [
+      "DOF",
+      "INEGI",
+      "IMSS",
+      "STPS",
+      "Cámara de Diputados"
+    ],
+    "covered": true,
+    "publishedDate": "2026-11-29",
+    "publishedSlug": "industria-familiar-lft-capitulo-xv-articulo-351-mexico-2026"
   }
 ]
