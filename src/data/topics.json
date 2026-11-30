@@ -5892,5 +5892,30 @@
     "covered": true,
     "publishedDate": "2026-11-29",
     "publishedSlug": "industria-familiar-lft-capitulo-xv-articulo-351-mexico-2026"
+  },
+  {
+    "id": "asignaciones-familiares-ayuda-asistencial-imss-arquitectura-2026",
+    "title": "Asignaciones familiares y ayuda asistencial del IMSS: arquitectura de los complementos a pensión en 2026",
+    "category": "pensiones",
+    "description": "Análisis del régimen de asignaciones familiares y ayuda asistencial del IMSS: porcentajes, requisitos, régimen aplicable (Ley 73 y Ley 97) y criterios de la SCJN sobre complementos a pensión.",
+    "keyPoints": [
+      "Ley 73 (arts. 164-169): 15% esposa/concubina, 10% por hijo menor de 16, 10% por hijo 16-25 estudiante, 10% por ascendiente dependiente",
+      "Ayuda asistencial del art. 166 LSS 1973: 15% si no hay dependientes, 10% con un solo ascendiente",
+      "Topes de los arts. 168 y 169 LSS 1973: piso con referencia al salario mínimo y techo al 100% del salario promedio",
+      "Ley 97 (arts. 138-140 Bis): asignación del 15% por esposa/concubina y ayuda asistencial hasta 20% por estado físico",
+      "La pensión de viudez no absorbe los complementos del titular (criterio de tribunales colegiados y art. 153 LSS 1973)",
+      "Jurisprudencia 2a./J. 122/2018 (10a.) de la SCJN: pago autónomo de asignaciones y ayudas asistenciales",
+      "Última reforma de los artículos vigentes publicada en DOF 07-06-2024",
+      "Ajuste proporcional del porcentaje final por aplicación del art. 169 LSS 1973"
+    ],
+    "dataSources": [
+      "IMSS",
+      "Cámara de Diputados",
+      "DOF",
+      "SCJN"
+    ],
+    "covered": true,
+    "publishedDate": "2026-11-30",
+    "publishedSlug": "asignaciones-familiares-ayuda-asistencial-imss-arquitectura-2026"
   }
 ]
