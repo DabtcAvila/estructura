@@ -5892,5 +5892,33 @@
     "covered": true,
     "publishedDate": "2026-11-29",
     "publishedSlug": "industria-familiar-lft-capitulo-xv-articulo-351-mexico-2026"
+  },
+  {
+    "id": "salario-minimo-zona-libre-frontera-norte-balance-2026",
+    "title": "Salario mínimo de la Zona Libre de la Frontera Norte: trayectoria 2019-2026 y balance a siete años",
+    "category": "laboral",
+    "description": "Análisis de la segunda área geográfica salarial creada por CONASAMI con el decreto de estímulos fiscales de 2018: trayectoria 2019-2026, metodología de fijación y evidencia sobre empleo, inflación e informalidad.",
+    "keyPoints": [
+      "Decreto de estímulos fiscales región fronteriza norte, DOF 31 de diciembre de 2018, vigente hasta 31 de diciembre de 2026",
+      "ZLFN comprende una franja de 25 km al sur de la frontera con EEUU, 43 municipios en BC, Son, Chih, Coah, NL y Tam",
+      "Trayectoria salario mínimo ZLFN: 176.72 (2019) → 440.87 pesos diarios (2026), incremento nominal acumulado 149%",
+      "Razón ZLFN/general: 1.72 en 2019, 1.51 entre 2020 y 2025, 1.40 en 2026 tras fijación asimétrica",
+      "Fijación 2026 sin MIR en ZLFN y con aumento de solo 5%, versus MIR de 17.01 pesos más 6.5% en zona general",
+      "Banxico (2019): impacto de 1.16 pp en inflación ZLFN, compensado por reducción IVA; efecto nacional neto 0.42 pp",
+      "ENOE 3T 2026: informalidad 35.9% Chih, 36.0% BC, 43.2% Tam, frente a 55.0% nacional",
+      "IMSS 2026: Baja California suma 112,454 nuevos puestos ene-ago; Ciudad Juárez acumula -40,852 desde marzo 2023",
+      "Evidencia dividida sobre empleo: Banxico negativo, CONASAMI (controles sintéticos), Observatorio Laboral STPS y Colef sin efecto significativo"
+    ],
+    "dataSources": [
+      "DOF",
+      "CONASAMI",
+      "Banco de México",
+      "INEGI",
+      "IMSS",
+      "STPS"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-01",
+    "publishedSlug": "salario-minimo-zona-libre-frontera-norte-balance-2026"
   }
 ]
