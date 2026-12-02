@@ -5892,5 +5892,35 @@
     "covered": true,
     "publishedDate": "2026-11-29",
     "publishedSlug": "industria-familiar-lft-capitulo-xv-articulo-351-mexico-2026"
+  },
+  {
+    "id": "planes-personales-retiro-ppr-articulo-151-lisr-mexico-2026",
+    "title": "Planes Personales de Retiro en México: arquitectura del artículo 151 fracción V de la LISR, ecosistema institucional y lectura 2026",
+    "category": "pensiones",
+    "description": "Análisis del régimen fiscal y operativo de los Planes Personales de Retiro (PPR) bajo el artículo 151 fracción V de la LISR: topes con la UMA 2026, instituciones autorizadas por el SAT y lugar del instrumento en el tercer pilar del sistema de pensiones.",
+    "keyPoints": [
+      "Artículo 151 fracción V de la LISR, última reforma DOF 1-abr-2024: deducción de aportaciones a PPR con límite del 10% del ingreso acumulable y tope absoluto de 5 UMA anuales",
+      "UMA 2026 (INEGI, 8-ene-2026): diaria $117.31, anual $42,794.64, aplica desde el 1-feb-2026; tope PPR 2026 = $213,973.20",
+      "El límite PPR queda fuera del tope global de deducciones personales del artículo 151",
+      "Permanencia hasta los 65 años o invalidez/incapacidad; retiro anticipado convierte en ingreso acumulable la totalidad retirada",
+      "CFDI con uso D06 y constancia anual de la institución como requisitos documentales",
+      "39 instituciones autorizadas por el SAT para administrar PPR a marzo de 2026",
+      "Ahorro voluntario SAR >$173,000 millones de pesos al cierre de 2024 (CONSAR)",
+      "ENIF 2024: 42.2% de tenencia de cuenta de retiro, brecha de género de 17.2 pp",
+      "SIREPP 2025 (planes ocupacionales): 3,222 planes, 2,938 empresas, 1,913,445 trabajadores activos",
+      "Artículo 185 LISR (figura distinta): tope $152,000 anuales, difiere impuesto"
+    ],
+    "dataSources": [
+      "DOF",
+      "SAT",
+      "INEGI",
+      "CONSAR",
+      "CNBV",
+      "CIEP",
+      "IMCO"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-02",
+    "publishedSlug": "planes-personales-retiro-ppr-articulo-151-lisr-mexico-2026"
   }
 ]
