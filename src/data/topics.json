@@ -5892,5 +5892,34 @@
     "covered": true,
     "publishedDate": "2026-11-29",
     "publishedSlug": "industria-familiar-lft-capitulo-xv-articulo-351-mexico-2026"
+  },
+  {
+    "id": "padron-pensionados-imss-ley-73-ley-97-gobierno-federal-2026",
+    "title": "Padrón de pensionados del IMSS: magnitud del régimen de 1973, composición y la carga a cargo del Gobierno Federal en 2025-2026",
+    "category": "pensiones",
+    "description": "Radiografía del padrón de pensionados en curso de pago del IMSS: casi 4.9 millones bajo la Ley de 1973, 63,747 pensiones garantizadas de la Ley de 1997 y 782 mil millones de pesos ejercidos a cargo del Gobierno Federal en 2025.",
+    "keyPoints": [
+      "Comunicado IMSS 480/2025: casi 4.9 millones de pensionados Ley 73 y 38 mil solicitudes en trámite a julio de 2025",
+      "6,116,920 personas pensionadas y familiares con derecho a prestaciones del SEM (Informe IMSS 2025-2026)",
+      "SRT: 257,321 pensiones definitivas Ley 73 al cierre de 2025 con 11,686 millones de pesos de gasto",
+      "SIV: 1,430,157 pensiones definitivas Ley 73 al cierre de 2025 con 125,004 millones de pesos",
+      "SIV: 24,304 rentas vitalicias Ley 97 otorgadas en 2025 con suma asegurada de 16,229 millones de pesos",
+      "Pensiones garantizadas Ley 97 (RCV): 63,747 al cierre de 2025 con 3,987.2 millones de pesos",
+      "Crecimiento 29% anual promedio tras la reforma al artículo 154 LSS vigente desde enero de 2021",
+      "Paquete Económico 2027: 120,900 pensiones emitidas Ley 97 a junio 2026; 89% con reforma de semanas",
+      "Fondo de Pensiones para el Bienestar: 5,636 beneficiarios vigentes y 4,701.6 pesos de complemento promedio al cierre de 2025",
+      "Pasivo actuarial RJP: OBD de 2.4 billones de pesos y obligaciones totales de 2.51 billones al 31 de diciembre de 2025",
+      "Ingresos y egresos a cargo del Gobierno Federal por pensiones: 783,345 y 782,502 millones de pesos en 2025"
+    ],
+    "dataSources": [
+      "IMSS",
+      "SHCP",
+      "DOF",
+      "CONSAR",
+      "Lockton México"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-03",
+    "publishedSlug": "padron-pensionados-imss-ley-73-ley-97-gobierno-federal-2026"
   }
 ]
