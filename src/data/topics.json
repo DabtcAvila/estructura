@@ -5892,5 +5892,32 @@
     "covered": true,
     "publishedDate": "2026-11-29",
     "publishedSlug": "industria-familiar-lft-capitulo-xv-articulo-351-mexico-2026"
+  },
+  {
+    "id": "emec-inegi-arquitectura-comercio-interior-2026",
+    "title": "EMEC: arquitectura metodológica de la Encuesta Mensual sobre Empresas Comerciales y su lectura a 2026",
+    "category": "datos",
+    "description": "Diseño institucional, evolución histórica, marco muestral y variables de la EMEC del INEGI, con el papel del comercio interior en el PIB y en la economía informal a 2026.",
+    "keyPoints": [
+      "EMEC nace en 1983 como Encuesta Mensual sobre Establecimientos Comerciales en el AMCM",
+      "Rediseño 2014: unidad de observación cambia de establecimiento a empresa; cobertura pasa a entidades federativas",
+      "Marzo 2019: cobertura nacional para las 32 entidades federativas",
+      "Serie vigente base 2018=100 con SCIAN 2018, índice Laspeyres con ponderación censal fija",
+      "Universo: subsectores SCIAN 43 (comercio al por mayor) y 46 (comercio al por menor)",
+      "Diseño combinado determinístico-probabilístico con muestra entre 6,560 y 7,751 empresas",
+      "Variables: ingresos, personal ocupado, remuneraciones, gastos y mercancías adquiridas",
+      "Insumo del IGAE, del PIB trimestral y del PIB por entidad federativa",
+      "Comercio al por menor 10.7% y comercio al por mayor 9.5% del PIB a precios básicos (4T2025)",
+      "Comercio al por mayor y al por menor concentran 20.0% de las ocupaciones remuneradas (2024)",
+      "Comercio al por menor representa 29.0% y mayoreo 6.8% del valor agregado informal (2024)"
+    ],
+    "dataSources": [
+      "INEGI",
+      "SNIEG",
+      "BBVA Research"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-04",
+    "publishedSlug": "emec-inegi-arquitectura-comercio-interior-2026"
   }
 ]
