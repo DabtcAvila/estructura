@@ -5892,5 +5892,31 @@
     "covered": true,
     "publishedDate": "2026-11-29",
     "publishedSlug": "industria-familiar-lft-capitulo-xv-articulo-351-mexico-2026"
+  },
+  {
+    "id": "cuenta-corriente-balanza-pagos-mexico-estructura-2026",
+    "title": "Cuenta corriente de la balanza de pagos de México: estructura y balance 2026",
+    "category": "datos",
+    "description": "Arquitectura, componentes y lectura reciente de la cuenta corriente mexicana a partir de los reportes de Banxico, INEGI y la Secretaría de Economía.",
+    "keyPoints": [
+      "Metodología MBP6 del FMI y los cuatro componentes de la cuenta corriente",
+      "Saldos trimestrales 2026 según Banxico: -15,878, +8,927 y +1,142 mdd",
+      "Revisión del déficit anual 2024 de 0.3% a 0.9% del PIB",
+      "Remesas 2025: 61,791 mdd y primer retroceso anual en 11 años",
+      "Balanza comercial enero-octubre 2026: superávit de 9,552 mdd (INEGI)",
+      "IED enero-septiembre 2026: 43,090 mdd, récord histórico para 9 meses",
+      "Salida neta de inversión de cartera por 11,696 mdd en el tercer trimestre",
+      "Reservas internacionales cierre 2025: 251,875 mdd"
+    ],
+    "dataSources": [
+      "Banxico",
+      "INEGI",
+      "Secretaría de Economía",
+      "FMI",
+      "HR Ratings"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-05",
+    "publishedSlug": "cuenta-corriente-mexico-estructura-balance-2026"
   }
 ]
