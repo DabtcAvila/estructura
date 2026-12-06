@@ -5918,5 +5918,28 @@
     "covered": true,
     "publishedDate": "2026-12-05",
     "publishedSlug": "cuenta-corriente-mexico-estructura-balance-2026"
+  },
+  {
+    "id": "relacion-individual-trabajo-articulos-20-26",
+    "title": "Artículos 20 a 26 de la LFT: construcción jurídica de la relación individual de trabajo",
+    "category": "laboral",
+    "description": "Análisis de los artículos 20 a 26 de la LFT: definición de la relación individual de trabajo, presunción legal, trabajo infantil y contrato escrito.",
+    "keyPoints": [
+      "Definición de relación y contrato (artículo 20)",
+      "Presunción legal del artículo 21 y carga probatoria",
+      "Protección del trabajo infantil (artículos 22, 22 Bis y 23)",
+      "Forma escrita y contenido mínimo del artículo 25",
+      "Protección del artículo 26 frente a la informalidad contractual"
+    ],
+    "dataSources": [
+      "DOF",
+      "INEGI",
+      "SCJN",
+      "STPS",
+      "OIT"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-06",
+    "publishedSlug": "relacion-individual-trabajo-articulos-20-26-lft-2026"
   }
 ]
