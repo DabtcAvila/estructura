@@ -5941,5 +5941,26 @@
     "covered": true,
     "publishedDate": "2026-12-06",
     "publishedSlug": "relacion-individual-trabajo-articulos-20-26-lft-2026"
+  },
+  {
+    "id": "mandatos-inversion-sar-gestores-globales",
+    "title": "Mandatos de inversión en el SAR: delegación de activos a gestores globales y balance 2026",
+    "category": "pensiones",
+    "description": "Arquitectura y balance 2026 de los mandatos de inversión que permiten a las AFORES delegar carteras en gestores globales autorizados por CONSAR.",
+    "keyPoints": [
+      "Origen y marco normativo de los mandatos (LSAR, disposiciones CONSAR, lineamientos CAR)",
+      "Perfil del mandatario elegible y requisitos de solvencia",
+      "Vehículos de inversión internacional: ETF, fondos indizados, fondos activos y mandatos",
+      "Trayectoria histórica desde 2011 y principales mandatarios adjudicados",
+      "Tope de 20% en valores extranjeros y reformas recientes del régimen de inversión"
+    ],
+    "dataSources": [
+      "CONSAR",
+      "DOF",
+      "AMAFORE"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-07",
+    "publishedSlug": "mandatos-inversion-sar-gestores-globales-balance-2026"
   }
 ]
