@@ -5941,5 +5941,29 @@
     "covered": true,
     "publishedDate": "2026-12-06",
     "publishedSlug": "relacion-individual-trabajo-articulos-20-26-lft-2026"
+  },
+  {
+    "id": "ayuda-gastos-funeral-imss-articulo-104",
+    "title": "Ayuda para gastos de funeral del IMSS: la prestación en dinero del artículo 104 LSS en 2026",
+    "category": "pensiones",
+    "description": "Monto en UMA, requisitos, trámite y cobertura efectiva de la ayuda para gastos de funeral que el IMSS otorga conforme al artículo 104 de la LSS.",
+    "keyPoints": [
+      "Ubicación en el Capítulo IV de la LSS y naturaleza jurídica",
+      "Monto en UMA tras la reforma constitucional de 2016",
+      "Requisitos y trámite IMSS-01-010",
+      "Contraste con el artículo 138 de la Ley del ISSSTE",
+      "Rezago frente al costo real de los servicios funerarios",
+      "Debate SCJN sobre UMA y salario mínimo"
+    ],
+    "dataSources": [
+      "IMSS",
+      "INEGI",
+      "DOF",
+      "SCJN",
+      "Profeco"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-08",
+    "publishedSlug": "ayuda-gastos-funeral-imss-articulo-104-lss-2026"
   }
 ]
