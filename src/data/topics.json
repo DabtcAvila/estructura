@@ -5965,5 +5965,29 @@
     "covered": true,
     "publishedDate": "2026-12-08",
     "publishedSlug": "ayuda-gastos-funeral-imss-articulo-104-lss-2026"
+  },
+  {
+    "id": "molec-habito-lector-mexico",
+    "title": "MOLEC 2026: una década de medición del hábito lector en México y la erosión de la lectura impresa",
+    "category": "datos",
+    "description": "Resultados del Módulo sobre Lectura 2026 del INEGI, trayectoria 2015-2026 y lectura del nuevo marco metodológico que reconoce las redes sociales como material lector.",
+    "keyPoints": [
+      "Arquitectura metodológica del MOLEC y ruptura 2025",
+      "Serie 2015-2024 bajo cobertura 18 años y más",
+      "Resultados 2026 bajo cobertura ampliada a 12 años y más",
+      "Brechas por escolaridad, edad y tipo de soporte",
+      "Lectores exclusivos de redes sociales",
+      "Programa Nacional Salas de Lectura y FCE"
+    ],
+    "dataSources": [
+      "INEGI",
+      "SEP",
+      "FCE",
+      "UNESCO",
+      "OCDE"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-09",
+    "publishedSlug": "molec-2026-habito-lector-mexico-trayectoria-decada-inegi"
   }
 ]
