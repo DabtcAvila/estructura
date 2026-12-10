@@ -5965,5 +5965,27 @@
     "covered": true,
     "publishedDate": "2026-12-08",
     "publishedSlug": "ayuda-gastos-funeral-imss-articulo-104-lss-2026"
+  },
+  {
+    "id": "tasa-objetivo-banxico-ciclo-2021-2026",
+    "title": "Tasa objetivo del Banco de México: ciclo 2021-2026 y transición a terreno neutral",
+    "category": "datos",
+    "description": "Trayectoria de la tasa de interés interbancaria a un día de Banxico entre 2021 y 2026, marco legal, instrumento, decisiones clave y postura monetaria neutral.",
+    "keyPoints": [
+      "Marco constitucional y Ley del Banco de México",
+      "Instrumento de tasa objetivo y canales de transmisión",
+      "Ciclo restrictivo 2021-2023 hasta 11.25%",
+      "Ciclo de bajas 2024-2026 y nuevo nivel en 6.25%",
+      "Estimación de tasa neutral y diferencial con la Fed"
+    ],
+    "dataSources": [
+      "Banxico",
+      "INEGI",
+      "DOF",
+      "CEFP"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-10",
+    "publishedSlug": "tasa-objetivo-banxico-ciclo-2021-2026-terreno-neutral"
   }
 ]
