@@ -5965,5 +5965,27 @@
     "covered": true,
     "publishedDate": "2026-12-08",
     "publishedSlug": "ayuda-gastos-funeral-imss-articulo-104-lss-2026"
+  },
+  {
+    "id": "imai-inegi-arquitectura-ciclo-manufacturero",
+    "title": "Indicador Mensual de la Actividad Industrial (IMAI): arquitectura y lectura del ciclo manufacturero 2026",
+    "category": "datos",
+    "description": "Metodología del IMAI con base 2018, cobertura SCIAN, fuentes primarias y lectura desagregada de septiembre de 2026 con desempeño por sector y subsector.",
+    "keyPoints": [
+      "Arquitectura metodológica: Laspeyres base 2018 y cobertura SCIAN 2018",
+      "Fuentes primarias EMIM, ENEC, EIMM y ENOE",
+      "Ajuste estacional X-13ARIMA-SEATS y técnica Denton",
+      "Lectura desestacionalizada y original de septiembre de 2026",
+      "Articulación con IGAE, IOAE, IMOAM e IMAIEF",
+      "Radiografía subsectorial de la manufactura y el ciclo automotriz"
+    ],
+    "dataSources": [
+      "INEGI",
+      "Banxico",
+      "BBVA Research"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-11",
+    "publishedSlug": "imai-inegi-arquitectura-septiembre-2026-ciclo-manufacturero"
   }
 ]
