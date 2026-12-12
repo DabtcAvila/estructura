@@ -5987,5 +5987,30 @@
     "covered": true,
     "publishedDate": "2026-12-11",
     "publishedSlug": "imai-inegi-arquitectura-septiembre-2026-ciclo-manufacturero"
+  },
+  {
+    "id": "cuenta-sar-divorcio-pension-alimenticia-scjn",
+    "title": "Cuenta individual del SAR frente al divorcio y la pensión alimenticia: alcance del artículo 79 LSAR y de la tesis 1a./J. 250/2025 de la SCJN",
+    "category": "pensiones",
+    "description": "Análisis del principio de inembargabilidad de la cuenta individual SAR frente a la sociedad conyugal y a la obligación alimentaria, a la luz de la tesis 1a./J. 250/2025 derivada del amparo en revisión 652/2024.",
+    "keyPoints": [
+      "Artículo 79 LSAR y principio de inembargabilidad",
+      "Propiedad del trabajador bajo modalidades: artículos 169 LSS y 83 LISSSTE",
+      "Tratamiento del saldo SAR en sociedad conyugal y liquidación en juicio familiar",
+      "Código Nacional de Procedimientos Civiles y Familiares 2023",
+      "Amparo en revisión 652/2024 y tesis 1a./J. 250/2025 de la Primera Sala",
+      "Orden de prelación: aportaciones voluntarias, luego subcuenta de retiro",
+      "Estadística de Divorcios 2024 y 2025 del INEGI",
+      "Brecha de género en saldos de la cuenta individual"
+    ],
+    "dataSources": [
+      "SCJN",
+      "CONSAR",
+      "INEGI",
+      "Cámara de Diputados"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-12",
+    "publishedSlug": "afore-divorcio-pension-alimenticia-scjn-tesis-250-2025"
   }
 ]
