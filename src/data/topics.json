@@ -6012,5 +6012,29 @@
     "covered": true,
     "publishedDate": "2026-12-12",
     "publishedSlug": "afore-divorcio-pension-alimenticia-scjn-tesis-250-2025"
+  },
+  {
+    "id": "prescripcion-acciones-laborales-lft",
+    "title": "Prescripción de las acciones laborales: artículos 516 a 522 LFT y el nuevo sistema de justicia",
+    "category": "laboral",
+    "description": "Arquitectura del Título Décimo de la LFT, la antinomia entre interrupción y suspensión tras la reforma de 2019 y el impacto en centros de conciliación y tribunales laborales.",
+    "keyPoints": [
+      "Plazo general de un año del artículo 516",
+      "Plazos excepcionales de uno y dos meses (artículos 517 y 518)",
+      "Interrupción y suspensión tras la reforma de 2019",
+      "Contradicción de criterios 141/2024 de la Segunda Sala de la SCJN",
+      "Panorama cuantitativo del contencioso laboral federal y local"
+    ],
+    "dataSources": [
+      "Cámara de Diputados",
+      "SCJN",
+      "INEGI RALABF",
+      "INEGI ERLAJUL",
+      "CJF",
+      "STPS Inderlab"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-13",
+    "publishedSlug": "prescripcion-acciones-laborales-lft-516-522-mexico-2026"
   }
 ]
