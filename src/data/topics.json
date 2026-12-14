@@ -6036,5 +6036,29 @@
     "covered": true,
     "publishedDate": "2026-12-13",
     "publishedSlug": "prescripcion-acciones-laborales-lft-516-522-mexico-2026"
+  },
+  {
+    "id": "emec-inegi-comercio-mayor-menor-septiembre-2026",
+    "title": "EMEC a septiembre de 2026: asimetría entre comercio al por mayor y al por menor",
+    "category": "datos",
+    "description": "Lectura de la Encuesta Mensual sobre Empresas Comerciales del INEGI al corte de septiembre de 2026, su aparato metodológico y su contraste con el IGAE.",
+    "keyPoints": [
+      "Variación mensual y anual del mayoreo y del menudeo en septiembre de 2026",
+      "Diseño probabilístico y base 2018 tras la actualización de 2023",
+      "Heterogeneidad por subsector y por entidad federativa",
+      "Divergencia entre ingresos y personal ocupado en el comercio formal",
+      "Complementos con la Cuenta satélite del Comercio Electrónico y la Medición de la Economía Informal"
+    ],
+    "dataSources": [
+      "INEGI EMEC",
+      "INEGI IGAE",
+      "INEGI Censos Económicos 2019",
+      "INEGI Medición de la Economía Informal",
+      "INEGI Cuenta satélite del Comercio Electrónico",
+      "ANTAD"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-14",
+    "publishedSlug": "emec-inegi-septiembre-2026-comercio-mayor-menor"
   }
 ]
