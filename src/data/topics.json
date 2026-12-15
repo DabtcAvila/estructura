@@ -6060,5 +6060,29 @@
     "covered": true,
     "publishedDate": "2026-12-14",
     "publishedSlug": "emec-inegi-septiembre-2026-comercio-mayor-menor"
+  },
+  {
+    "id": "hablantes-lengua-indigena-autoadscripcion-censo-2020",
+    "title": "Hablantes de lengua indígena y autoadscripción indígena en México: dos criterios estadísticos y una misma brecha estructural en el Censo 2020",
+    "category": "datos",
+    "description": "Radiografía de la población indígena en México a partir del Censo 2020 y la ENADID 2023: habla de lengua, autoadscripción, hogares indígenas y brechas educativas y de servicios.",
+    "keyPoints": [
+      "Divergencia entre los criterios de habla, autoadscripción y hogar indígena",
+      "Catálogo del INALI: 11 familias, 68 agrupaciones y 364 variantes lingüísticas",
+      "Concentración geográfica en Oaxaca, Chiapas, Yucatán y la península",
+      "Brechas educativas, sanitarias y materiales respecto a hogares no indígenas",
+      "Reforma al artículo 2º constitucional de septiembre de 2024"
+    ],
+    "dataSources": [
+      "INEGI Censo 2020",
+      "INEGI ENADID 2023",
+      "CONAPO",
+      "INALI",
+      "INEGI ENADIS 2022",
+      "INPI"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-15",
+    "publishedSlug": "hablantes-lengua-indigena-autoadscripcion-censo-2020-mexico"
   }
 ]
