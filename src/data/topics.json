@@ -6060,5 +6060,30 @@
     "covered": true,
     "publishedDate": "2026-12-14",
     "publishedSlug": "emec-inegi-septiembre-2026-comercio-mayor-menor"
+  },
+  {
+    "id": "capital-constitutivo-imss-articulo-79-lss-2026",
+    "title": "Capital constitutivo del IMSS: arquitectura jurídica y actuarial del fincamiento al patrón",
+    "category": "pensiones",
+    "description": "Diagnóstico 2026 del capital constitutivo del IMSS: supuestos de los artículos 77, 88 y 149 LSS, integración del artículo 79, oportunidad del cobro, plazo quinquenal y defensa patronal.",
+    "keyPoints": [
+      "Supuestos de procedencia en riesgos de trabajo, enfermedades y maternidad, invalidez y vida",
+      "Integración del artículo 79 LSS y 5% de gastos de administración",
+      "Oportunidad del fincamiento según el criterio 48/2023 de la Prodecon",
+      "Tesis 2a./J. 78/2021 de la Segunda Sala de la SCJN sobre procedencia",
+      "Costos unitarios por nivel de atención médica publicados en el DOF",
+      "Medios de defensa patronal frente al crédito fiscal"
+    ],
+    "dataSources": [
+      "Cámara de Diputados LSS",
+      "IMSS procedimientos internos",
+      "Diario Oficial de la Federación",
+      "SCJN Semanario Judicial de la Federación",
+      "Prodecon criterios sustantivos",
+      "IMSS Informe al Ejecutivo Federal 2025-2026"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-16",
+    "publishedSlug": "capital-constitutivo-imss-articulo-79-lss-fincamiento-2026"
   }
 ]
