@@ -6060,5 +6060,30 @@
     "covered": true,
     "publishedDate": "2026-12-14",
     "publishedSlug": "emec-inegi-septiembre-2026-comercio-mayor-menor"
+  },
+  {
+    "id": "seguro-salud-familia-imss-articulo-240",
+    "title": "Seguro de Salud para la Familia: artículo 240 de la Ley del Seguro Social y cobertura al cierre de 2026",
+    "category": "pensiones",
+    "description": "Arquitectura jurídica y financiera del aseguramiento voluntario del IMSS para familias sin seguridad social, cuotas 2026 y balance de la modalidad 33.",
+    "keyPoints": [
+      "Base jurídica en los artículos 240 a 243 de la LSS y en el RACERF",
+      "Tabla de cuotas anuales vigentes desde marzo de 2026 por grupo de edad",
+      "Exclusiones, periodos de espera y filtros por preexistencias",
+      "Perfil demográfico del padrón: 144,248 asegurados al cierre de 2025",
+      "Posición dentro del régimen voluntario frente al Seguro Facultativo",
+      "Tensiones de suficiencia financiera y articulación con IMSS-Bienestar"
+    ],
+    "dataSources": [
+      "IMSS Informe al Ejecutivo Federal y al Congreso 2025-2026",
+      "IMSS Trámite IMSS-02-014",
+      "Ley del Seguro Social",
+      "RACERF",
+      "INEGI ENIGH 2024",
+      "CONEVAL"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-17",
+    "publishedSlug": "seguro-salud-familia-imss-articulo-240-lss-cuotas-2026"
   }
 ]
