@@ -6085,5 +6085,27 @@
     "covered": true,
     "publishedDate": "2026-12-17",
     "publishedSlug": "seguro-salud-familia-imss-articulo-240-lss-cuotas-2026"
+  },
+  {
+    "id": "sistema-alertas-shcp-deuda-subnacional",
+    "title": "Sistema de Alertas SHCP: semaforización de deuda subnacional, balance 2016-2026",
+    "category": "datos",
+    "description": "Diez años de la Ley de Disciplina Financiera y el Sistema de Alertas: metodología, indicadores, resultados por entidad y lecciones del endeudamiento subnacional.",
+    "keyPoints": [
+      "Marco legal LDFEFM 2016 y arquitectura institucional",
+      "Tres indicadores y umbrales de clasificación",
+      "Techos de financiamiento neto por nivel",
+      "Resultados por entidad al tercer trimestre de 2026",
+      "Trayectoria 2016-2026 y limitaciones del diseño"
+    ],
+    "dataSources": [
+      "SHCP",
+      "CEFP",
+      "ASF",
+      "DOF"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-18",
+    "publishedSlug": "sistema-alertas-shcp-deuda-subnacional-balance-2016-2026"
   }
 ]
