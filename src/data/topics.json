@@ -6107,5 +6107,28 @@
     "covered": true,
     "publishedDate": "2026-12-18",
     "publishedSlug": "sistema-alertas-shcp-deuda-subnacional-balance-2016-2026"
+  },
+  {
+    "id": "conservacion-derechos-asegurado-lss",
+    "title": "Conservación de derechos del asegurado: artículos 150 y 151 de la Ley del Seguro Social",
+    "category": "pensiones",
+    "description": "Arquitectura legal del plazo de conservación y del reconocimiento de cotizaciones previas al reingreso al régimen obligatorio del IMSS, con lectura jurisprudencial y datos de rotación laboral 2026.",
+    "keyPoints": [
+      "Artículo 150 LSS: cuarta parte del tiempo cotizado, piso de doce meses",
+      "Artículo 151 LSS: reconocimiento con veintiséis o cincuenta y dos semanas",
+      "Interacción con los requisitos de la Ley 73 y la Ley 97",
+      "Lectura de la Segunda Sala de la SCJN sobre la fracción III",
+      "Afiliación y rotación en el IMSS al cierre de noviembre de 2026"
+    ],
+    "dataSources": [
+      "Cámara de Diputados",
+      "IMSS",
+      "DOF",
+      "SCJN",
+      "CEFP"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-19",
+    "publishedSlug": "conservacion-derechos-asegurado-articulos-150-151-lss-2026"
   }
 ]
