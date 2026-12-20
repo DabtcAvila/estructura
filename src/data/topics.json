@@ -6107,5 +6107,27 @@
     "covered": true,
     "publishedDate": "2026-12-18",
     "publishedSlug": "sistema-alertas-shcp-deuda-subnacional-balance-2016-2026"
+  },
+  {
+    "id": "tribunales-laborales-federales-arquitectura",
+    "title": "Tribunales Laborales Federales: arquitectura del nuevo sistema de justicia laboral y balance 2022-2026",
+    "category": "laboral",
+    "description": "Arquitectura institucional del nuevo sistema de justicia laboral mexicano, implementación por etapas, productividad de los TLF, duración de juicios y transición al OAJ.",
+    "keyPoints": [
+      "Reforma constitucional 2017 y LFT 2019",
+      "Tres etapas de implementación territorial 2020-2022",
+      "Modelo procesal oral y conciliación prejudicial",
+      "Carga, productividad y duración de los juicios",
+      "Transición del CJF al Órgano de Administración Judicial"
+    ],
+    "dataSources": [
+      "CJF",
+      "INEGI",
+      "STPS",
+      "DOF"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-20",
+    "publishedSlug": "tribunales-laborales-federales-arquitectura-balance-2026"
   }
 ]
