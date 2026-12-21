@@ -6107,5 +6107,25 @@
     "covered": true,
     "publishedDate": "2026-12-18",
     "publishedSlug": "sistema-alertas-shcp-deuda-subnacional-balance-2016-2026"
+  },
+  {
+    "id": "molec-2026-lectura-mexico",
+    "title": "MOLEC 2026: la lectura en México entre libros a la baja y redes sociales al alza",
+    "category": "datos",
+    "description": "Resultados del Módulo sobre Lectura 2026 del INEGI: cobertura, soportes, tiempo dedicado y brechas por edad, sexo y escolaridad.",
+    "keyPoints": [
+      "Cobertura de 78.6% en población de 12 años y más",
+      "Caída del promedio anual de libros de 4.2 a 3.9",
+      "Lectura en redes sociales rebasa al libro como material principal",
+      "Brecha de 25.8 puntos entre educación superior y básica",
+      "Serie histórica 2015-2024 y transición metodológica"
+    ],
+    "dataSources": [
+      "INEGI MOLEC",
+      "INEGI CSCM"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-21",
+    "publishedSlug": "molec-2026-lectura-mexico-libros-redes-sociales"
   }
 ]
