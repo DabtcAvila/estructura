@@ -6107,5 +6107,27 @@
     "covered": true,
     "publishedDate": "2026-12-18",
     "publishedSlug": "sistema-alertas-shcp-deuda-subnacional-balance-2016-2026"
+  },
+  {
+    "id": "nom-030-stps-servicios-preventivos-balance-17-anos-2026",
+    "title": "NOM-030-STPS-2009 a 17 años: arquitectura de los servicios preventivos de seguridad y salud en el trabajo y balance 2026",
+    "category": "laboral",
+    "description": "Balance a 17 años de la NOM-030-STPS-2009: arquitectura del régimen preventivo, umbral de 100 trabajadores, PASST y articulación con el Seguro de Riesgos de Trabajo del IMSS.",
+    "keyPoints": [
+      "Publicación DOF 22 de diciembre de 2009 y vigencia desde 22 de marzo de 2010",
+      "Umbral de 100 trabajadores como clave del grado de formalización",
+      "Diagnóstico y Programa de Seguridad y Salud en el Trabajo (PSST)",
+      "Articulación con PASST, VELAVO y artículo 72 LSS",
+      "Marco sancionatorio del artículo 994 LFT: 250 a 5,000 UMA"
+    ],
+    "dataSources": [
+      "STPS",
+      "IMSS",
+      "DOF",
+      "OIT"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-22",
+    "publishedSlug": "nom-030-stps-servicios-preventivos-balance-17-anos-2026"
   }
 ]
