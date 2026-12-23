@@ -6107,5 +6107,30 @@
     "covered": true,
     "publishedDate": "2026-12-18",
     "publishedSlug": "sistema-alertas-shcp-deuda-subnacional-balance-2016-2026"
+  },
+  {
+    "id": "inclusion-laboral-discapacidad-mexico",
+    "title": "Inclusión laboral de personas con discapacidad en México: arquitectura normativa, estímulos fiscales y evidencia estadística a 2026",
+    "category": "laboral",
+    "description": "Diagnóstico del régimen de inclusión laboral de personas con discapacidad en México: LFT, LGIPD, artículo 186 LISR, NOM-034-STPS-2016 y evidencia INEGI 2023-2024.",
+    "keyPoints": [
+      "Marco constitucional y convenios internacionales (CDPD, Convenio 159 OIT)",
+      "Obligación patronal del artículo 132 fracción XVI Bis LFT",
+      "NOM-034-STPS-2016 y accesibilidad en centros de trabajo",
+      "Estímulo fiscal del artículo 186 LISR",
+      "Participación económica y brecha por sexo (ENADID 2023)",
+      "Unidades económicas que contratan personal con discapacidad (CE 2024)",
+      "PNTEPD 2021-2024 y transición a 2026-2030"
+    ],
+    "dataSources": [
+      "INEGI",
+      "STPS",
+      "CONADIS",
+      "CNDH",
+      "DOF"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-23",
+    "publishedSlug": "inclusion-laboral-personas-discapacidad-mexico-2026"
   }
 ]
