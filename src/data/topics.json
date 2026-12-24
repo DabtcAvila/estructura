@@ -6132,5 +6132,29 @@
     "covered": true,
     "publishedDate": "2026-12-23",
     "publishedSlug": "inclusion-laboral-personas-discapacidad-mexico-2026"
+  },
+  {
+    "id": "subsidio-incapacidad-temporal-imss-articulo-98-lss",
+    "title": "Subsidio por incapacidad temporal del IMSS: artículos 96 a 101 LSS y pago bancario 2026",
+    "category": "pensiones",
+    "description": "Arquitectura del subsidio por enfermedad general del IMSS: cuatro semanas de cotización, 60% del SBC desde el cuarto día y ACDO.AS2.HCT.020926/266 para pago en cuenta bancaria.",
+    "keyPoints": [
+      "Base legal: artículos 96 a 101 LSS y relación con el artículo 42 LFT",
+      "Requisitos de cotización del artículo 97: cuatro semanas y seis cotizaciones para eventuales",
+      "Cálculo: 60% del SBC desde el cuarto día, hasta 78 semanas con prórroga",
+      "ACDO.AS2.HCT.020926/266.P.DPES del Consejo Técnico: umbrales para depósito bancario",
+      "Suspensión de la relación laboral (artículo 42 fracción II LFT) y obligaciones patronales",
+      "Comparación con el Convenio 102 OIT y estándares OCDE"
+    ],
+    "dataSources": [
+      "IMSS",
+      "DOF",
+      "Cámara de Diputados",
+      "OIT",
+      "Cuenta Pública"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-24",
+    "publishedSlug": "subsidio-incapacidad-temporal-imss-articulo-98-lss-2026"
   }
 ]
