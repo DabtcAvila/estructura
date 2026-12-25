@@ -6156,5 +6156,26 @@
     "covered": true,
     "publishedDate": "2026-12-24",
     "publishedSlug": "subsidio-incapacidad-temporal-imss-articulo-98-lss-2026"
+  },
+  {
+    "id": "tasa-global-fecundidad-mexico-intercensal-2025",
+    "title": "Tasa global de fecundidad en México: la caída por debajo del nivel de reemplazo en la Intercensal 2025",
+    "category": "datos",
+    "description": "Análisis de la TGF nacional y por entidad federativa según la Encuesta Intercensal 2025 del INEGI, contraste con proyecciones de CONAPO y lectura demográfica a 2026.",
+    "keyPoints": [
+      "TGF nacional 2024 de 1.2 hijos por mujer",
+      "Comparación entre ENADID 2023, Intercensal 2025 y nacimientos registrados",
+      "Heterogeneidad estatal: Chiapas vs CDMX",
+      "Desencuentro con proyecciones CONAPO 2016-2050",
+      "Implicaciones para bono demográfico y SAR"
+    ],
+    "dataSources": [
+      "INEGI",
+      "CONAPO",
+      "IMCO"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-25",
+    "publishedSlug": "tasa-global-fecundidad-mexico-intercensal-2025-reemplazo-2026"
   }
 ]
