@@ -6177,5 +6177,31 @@
     "covered": true,
     "publishedDate": "2026-12-25",
     "publishedSlug": "tasa-global-fecundidad-mexico-intercensal-2025-reemplazo-2026"
+  },
+  {
+    "id": "renta-vitalicia-retiro-programado-ley-97-imss",
+    "title": "Renta vitalicia frente a retiro programado en la Ley 97 del IMSS: arquitectura, monto constitutivo y reparto de riesgos a 2026",
+    "category": "pensiones",
+    "description": "Comparativa normativa y de mercado entre las dos modalidades de pensión que ofrece el Régimen 97 del IMSS, con cifras del Paquete Económico 2027 y datos de CNSF/AMIS a 2026.",
+    "keyPoints": [
+      "Artículos 157 y 164 LSS tras la reforma de 2020",
+      "Monto constitutivo (art. 159 LSS, art. 81 Ley SAR) y seguro de sobrevivencia",
+      "Disposiciones CONSAR sobre retiros programados, DOF 16 nov 2022",
+      "Cuatro aseguradoras especializadas y reincorporación de Pensiones Banamex",
+      "466.7 mmdp de monto constitutivo acumulado y 434 mil pensiones a jul 2026",
+      "Pensión promedio Ley 97 en 5,298 pesos a junio 2026"
+    ],
+    "dataSources": [
+      "LSS",
+      "DOF",
+      "CONSAR",
+      "CNSF",
+      "IMSS",
+      "AMIS",
+      "SHCP"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-26",
+    "publishedSlug": "renta-vitalicia-retiro-programado-ley-97-imss-2026"
   }
 ]
