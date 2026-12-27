@@ -6203,5 +6203,30 @@
     "covered": true,
     "publishedDate": "2026-12-26",
     "publishedSlug": "renta-vitalicia-retiro-programado-ley-97-imss-2026"
+  },
+  {
+    "id": "ieps-mexico-arquitectura-componentes-trayectoria-recaudatoria",
+    "title": "El Impuesto Especial sobre Producción y Servicios (IEPS) en México: arquitectura legal, componentes y trayectoria recaudatoria a 2026",
+    "category": "datos",
+    "description": "Arquitectura legal, cuotas y tasas por categoría, estímulo fiscal a combustibles, reformas del Paquete Económico 2026 y trayectoria recaudatoria del IEPS a 2026.",
+    "keyPoints": [
+      "LIEPS de 1980-1981 y sus reformas estructurales",
+      "Tasas ad valorem y cuotas específicas por categoría",
+      "Estímulo fiscal semanal al IEPS de combustibles automotrices",
+      "Reforma 2014 a bebidas azucaradas y alimentos no básicos",
+      "Paquete Económico 2026: tabaco 200%, bebidas saborizadas, edulcorantes, apuestas 50%",
+      "Recaudación SAT 2025: 671,271 mdp; LIF 2026: 761,501.9 mdp"
+    ],
+    "dataSources": [
+      "LIEPS",
+      "DOF",
+      "SHCP",
+      "SAT",
+      "CEFP",
+      "INSP"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-27",
+    "publishedSlug": "ieps-mexico-arquitectura-componentes-trayectoria-recaudatoria-2026"
   }
 ]
