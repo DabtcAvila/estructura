@@ -6228,5 +6228,30 @@
     "covered": true,
     "publishedDate": "2026-12-27",
     "publishedSlug": "ieps-mexico-arquitectura-componentes-trayectoria-recaudatoria-2026"
+  },
+  {
+    "id": "finiquito-liquidacion-mexico-lft-lisr",
+    "title": "Finiquito y liquidación en México: distinción jurídica, aritmética del pago y régimen fiscal del artículo 93 de la LISR en 2026",
+    "category": "laboral",
+    "description": "Diferencia jurídica entre finiquito y liquidación en la LFT, aritmética del cálculo con base en los artículos 48, 50, 76, 80, 87 y 162, exención de 90 UMA por año del artículo 93 LISR y la vía de los Centros de Conciliación.",
+    "keyPoints": [
+      "Distinción entre finiquito (toda terminación) y liquidación (despido injustificado)",
+      "Indemnización constitucional del artículo 48 y de veinte días por año del artículo 50 LFT",
+      "Prima de antigüedad del artículo 162 LFT y tope de dos salarios mínimos",
+      "Salarios caídos y tope de doce meses tras la reforma de 2012",
+      "Exención fiscal de 90 UMA por año de servicio del artículo 93 fracción XIII LISR",
+      "Vía de cobro ante Centros de Conciliación y PROFEDET en el nuevo modelo de justicia laboral"
+    ],
+    "dataSources": [
+      "LFT",
+      "LISR",
+      "INEGI",
+      "SCJN",
+      "CFCRL",
+      "CONASAMI"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-28",
+    "publishedSlug": "finiquito-liquidacion-mexico-lft-articulo-93-lisr-2026"
   }
 ]
