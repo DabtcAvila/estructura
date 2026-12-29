@@ -6253,5 +6253,27 @@
     "covered": true,
     "publishedDate": "2026-12-28",
     "publishedSlug": "finiquito-liquidacion-mexico-lft-articulo-93-lisr-2026"
+  },
+  {
+    "id": "encuesta-banxico-expectativas-especialistas",
+    "title": "Encuesta Banxico de expectativas: arquitectura, metodología y lectura de diciembre 2026",
+    "category": "datos",
+    "description": "Arquitectura institucional, panel, metodología de agregación y lectura de resultados de la Encuesta sobre las Expectativas de los Especialistas en Economía del Sector Privado del Banco de México a diciembre de 2026.",
+    "keyPoints": [
+      "Arquitectura institucional y publicación mensual con calendario anual",
+      "Panel de 39-41 grupos de analistas y metodología de agregación",
+      "Medianas de inflación, PIB, tipo de cambio y tasa de fondeo al cierre de 2026 y 2027",
+      "Expectativas de mercado laboral, finanzas públicas y sector externo",
+      "Factores limitantes al crecimiento y nivel de intensidad percibida",
+      "Articulación con los informes trimestrales del banco central"
+    ],
+    "dataSources": [
+      "Banxico",
+      "INEGI",
+      "CEFP"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-29",
+    "publishedSlug": "encuesta-banxico-expectativas-arquitectura-diciembre-2026"
   }
 ]
