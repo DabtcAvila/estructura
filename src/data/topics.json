@@ -6275,5 +6275,29 @@
     "covered": true,
     "publishedDate": "2026-12-29",
     "publishedSlug": "encuesta-banxico-expectativas-arquitectura-diciembre-2026"
+  },
+  {
+    "id": "haberes-retiro-pensiones-complementarias-pjf",
+    "title": "Haberes de retiro y pensiones complementarias del Poder Judicial Federal: arquitectura y balance tras la reforma de 2024",
+    "category": "pensiones",
+    "description": "Régimen pensionario del Poder Judicial de la Federación: haber de retiro vitalicio de ministros, plan de pensiones complementarias de jueces y magistrados, extinción de fideicomisos y conflicto administrativo 2025-2026.",
+    "keyPoints": [
+      "Haber de retiro vitalicio del artículo 183 de la Ley Orgánica del PJF",
+      "Plan de Pensiones Complementarias del CJF y reformas de septiembre y octubre de 2024",
+      "Décimo transitorio de la reforma judicial y condiciones al haber de retiro",
+      "Extinción de fideicomisos judiciales y transferencia de recursos a la Tesofe",
+      "Órgano de Administración Judicial y pagos a juzgadores en retiro 2025-2026",
+      "Presupuesto de Egresos 2026 del Ramo 03 y financiamiento vía gasto regularizable"
+    ],
+    "dataSources": [
+      "DOF",
+      "SCJN",
+      "CJF",
+      "OAJ",
+      "Cámara de Diputados"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-30",
+    "publishedSlug": "haberes-retiro-pensiones-complementarias-pjf-2026"
   }
 ]
