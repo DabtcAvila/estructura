@@ -6299,5 +6299,27 @@
     "covered": true,
     "publishedDate": "2026-12-30",
     "publishedSlug": "haberes-retiro-pensiones-complementarias-pjf-2026"
+  },
+  {
+    "id": "indice-marginacion-2020-conapo",
+    "title": "Índice de Marginación 2020: arquitectura metodológica del instrumento CONAPO",
+    "category": "datos",
+    "description": "Análisis del cambio metodológico del Índice de Marginación 2020 de CONAPO, sus nueve indicadores, resultados por entidad federativa y limitaciones comparativas con ediciones previas.",
+    "keyPoints": [
+      "Cambio metodológico de Análisis de Componentes Principales a DP2 (Pena Trapero)",
+      "Nueve indicadores a nivel entidad federativa y municipio en cuatro dimensiones",
+      "Variantes complementarias: Índice de Marginación Urbana y por Localidad",
+      "Resultados por entidad: muy alto en Guerrero, Chiapas y Oaxaca",
+      "Distribución municipal y municipios prioritarios",
+      "Discontinuidad estadística y complementariedad con mediciones de CONEVAL"
+    ],
+    "dataSources": [
+      "CONAPO",
+      "INEGI",
+      "CONEVAL"
+    ],
+    "covered": true,
+    "publishedDate": "2026-12-31",
+    "publishedSlug": "indice-marginacion-2020-conapo-arquitectura-metodologica"
   }
 ]
