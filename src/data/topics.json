@@ -6321,5 +6321,29 @@
     "covered": true,
     "publishedDate": "2026-12-31",
     "publishedSlug": "indice-marginacion-2020-conapo-arquitectura-metodologica"
+  },
+  {
+    "id": "tipologia-sindicatos-articulo-360-lft",
+    "title": "Tipología de sindicatos en el artículo 360 de la LFT y balance del registro ante el CFCRL a 2026",
+    "category": "laboral",
+    "description": "Taxonomía legal de los sindicatos mexicanos, tránsito del registro de la STPS y las juntas al CFCRL, y lectura del padrón sindical tras la reforma de 2019.",
+    "keyPoints": [
+      "Cinco modalidades enunciativas del artículo 360 LFT: gremial, empresa, industrial, nacional de industria y oficios varios",
+      "Sindicatos de patrones del artículo 361 LFT",
+      "Tránsito registral de la STPS y las juntas al CFCRL (2019-2021)",
+      "Repositorio público del registro laboral y transparencia sindical",
+      "Cifras de padrón, afiliación y contratos colectivos 2024-2026",
+      "Jurisprudencia de la Segunda Sala SCJN sobre libertad sindical y democracia interna"
+    ],
+    "dataSources": [
+      "CFCRL",
+      "DOF",
+      "INEGI",
+      "SCJN",
+      "OIT"
+    ],
+    "covered": true,
+    "publishedDate": "2027-01-01",
+    "publishedSlug": "tipologia-sindicatos-articulo-360-lft-cfcrl-registro-2026"
   }
 ]
