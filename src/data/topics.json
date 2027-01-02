@@ -6345,5 +6345,32 @@
     "covered": true,
     "publishedDate": "2027-01-01",
     "publishedSlug": "tipologia-sindicatos-articulo-360-lft-cfcrl-registro-2026"
+  },
+  {
+    "id": "reservas-financieras-imss-issste-suficiencia-2031-2036",
+    "title": "Reservas financieras y actuariales del IMSS y el ISSSTE: arquitectura, trayectoria 2019-2025 y ventana 2031-2036",
+    "category": "pensiones",
+    "description": "Arquitectura legal de las cuatro reservas de la seguridad social mexicana, trayectoria de acumulación 2019-2025 y ventana operativa 2031-2036 en los informes financieros y actuariales del IMSS y el ISSSTE.",
+    "keyPoints": [
+      "Cuatro tipos de reserva de la LSS y la LISSSTE: operativas, ROCF, RFA por seguro y RGFA",
+      "Trayectoria IMSS 2019-2025: de 278,182 a 573,416 mdp en reservas y Fondo Laboral",
+      "Brecha actuarial del SEM: prima de equilibrio 12.94% vs financiamiento 8.9%",
+      "RFA del SEM y GMP: 133,742 mdp, 0.19 veces un año de gasto del seguro",
+      "Ventana de suficiencia IMSS: cobertura hasta 2031, uso de reservas 2032-2035, déficit desde 2036",
+      "ISSSTE seguro de salud: RFA 125,275 mdp que se agotaría en 2030, déficit 2025 de 12,078 mdp",
+      "Pasivo del Régimen de Jubilaciones y Pensiones del IMSS: 3.30 billones de pesos en valor presente",
+      "Iniciativa de gobernanza de reservas de octubre de 2026 y vacíos vigentes"
+    ],
+    "dataSources": [
+      "IMSS",
+      "ISSSTE",
+      "CEFP",
+      "DOF",
+      "SCJN",
+      "Cámara de Diputados"
+    ],
+    "covered": true,
+    "publishedDate": "2027-01-02",
+    "publishedSlug": "reservas-financieras-imss-issste-suficiencia-2031-2036"
   }
 ]
